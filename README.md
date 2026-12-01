@@ -14,7 +14,7 @@
 
 ## About
 
-I'm a computer science student interested in how reliable software and intelligent systems are built. I work across backend development, machine learning, and computer vision, while strengthening the fundamentals that connect them. I prefer understanding a system end-to-end, building practical things, and learning from what breaks.
+I am USS. I love to build projects , I love to explore unique ideas , design matters a lot to me. I am a 2nd year Computer Science student , exploring different concepts of Computer Science, technology , life , philosophy. I am a person who believes in learning through building. 
 
 ## Under Active Development
 
