@@ -1,72 +1,51 @@
-<div align="center">
+<a href="https://garuda-info.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" width="100%" alt="SHRIDHAR UDAYAGIRI in large letters made of source code, with GARUDA, a quadcopter drawn in text, flying through them." /></picture></a>
+
+That's **GARUDA** flying through my name. It spots a drone from the ground, locks on and sends another drone after it. We trained its detector on more than 21,000 images, and it won first place at the KMIT College Expo. [**See how it works →**](https://garuda-info.vercel.app/)
+
+<br>
+
+## About me
+
+I'm Shridhar Udayagiri. I love building things, learning how they work, and yapping about tech and life to anyone who sits still long enough.
+
+I'm ambitious. My idea of homework was teaching my laptop to speak Telugu.
+
+By day I'm a second-year computer science student at KMIT and an AI/ML trainee at iHub-Data, IIIT Hyderabad. I'm also Second in Command of [Recurse](https://github.com/recursekmit), KMIT's technical club. It sounds military. Mostly it means getting a room full of people to make something. Under me, the club has run Recurse Writes and AFTERHOURS, a tech night that doesn't feel like one, and a lot of people worked hard on both.
+
+## My projects
 
 <p align="center">
-  <img src="assets/githubhero.png" width="100%" alt="Shridhar Udayagiri — I am burdened with glorious purpose." />
+<a href="https://yatharth.teentechindia.com"><img src="assets/poster-yatharth.svg" width="32%" alt="Poster for Yatharth: an apple drawn in text with a checkerboard stamped on it. One bad apple. Found it." /></a>
+<a href="https://github.com/theusscoder/FastSpeech2-English-Telugu-Svarah-IndicTTS"><img src="assets/poster-speech.svg" width="32%" alt="Poster for my neural text-to-speech models: a Telugu letter above a sound wave. Fluent in 1.8 hours. Took me years." /></a>
+<a href="https://github.com/theusscoder/Nukkad"><img src="assets/poster-nukkad.svg" width="32%" alt="Poster for Nukkad: a phone with a shop awning. A native Android app with AI on board." /></a>
 </p>
 
-****
+**[Yatharth](https://yatharth.teentechindia.com)** finds poisoned images and hidden backdoors in AI training data, fully offline. We planted 150. It found 150. Built with team SPARCX. [Code](https://github.com/TeamSparcX/yatharth)
 
-[Selected Work](#selected-work) · [Technical Inventory](#technical-inventory) · [Activity Log](#activity-log) · [Connect](#connect)
+**[Telugu and English voices](https://github.com/theusscoder/FastSpeech2-English-Telugu-Svarah-IndicTTS)** are two FastSpeech 2 models I trained on a laptop, on about five hours of speech each. [Hear them](https://github.com/theusscoder/FastSpeech2-English-Telugu-Svarah-IndicTTS/tree/main/Results)
 
-</div>
+**[Nukkad](https://github.com/theusscoder/Nukkad)** turns what you say into a structured request with Gemma 3 1B, on the phone itself, and sends it over MQTT to nearby shops. Each shop's phone replies using its own pricing rules, so the AI can't make up a price.
 
----
+## What I build with
 
-## About
+<p align="center">
+<img src="assets/tile-see.svg" width="23%" alt="See" />
+<img src="assets/tile-fly.svg" width="23%" alt="Fly" />
+<img src="assets/tile-ship.svg" width="23%" alt="Ship" />
+<img src="assets/tile-think.svg" width="23%" alt="Think" />
+</p>
 
-I am USS. I love to build projects , I love to explore unique ideas , design matters a lot to me. I am a 2nd year Computer Science student , exploring different concepts of Computer Science, technology , life , philosophy. I am a person who believes in learning through building. 
+**To see and hear:** PyTorch, OpenCV, YOLOv8, DINOv2, Transformers<br>
+**To fly:** Jetson Nano, Pixhawk, ESP32, MAVLink<br>
+**To ship:** FastAPI, PostgreSQL, Docker, React, Next.js, Jetpack Compose<br>
+**To think in:** Python, Java, TypeScript, Kotlin, SQL
 
-## Under Active Development
+## My year on GitHub
 
-<sub>LAST REVIEWED: 24 OCT 2026 · Update this date when you review your focus.</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg" /><img src="assets/city-light.svg" width="100%" alt="My last year on GitHub as a city at night. GARUDA flies over and the windows light up green." /></picture>
 
-- **Backend engineering** — APIs, databases, system design, and reliable services.
-- **Machine learning & computer vision** — model behaviour, visual data pipelines, and integrity.
-- **Data structures & algorithms** — problem-solving and stronger computer science fundamentals.
+Every tower is two weeks: the busier they were, the taller it stands and the more windows are lit. It rebuilds itself as I commit.
 
-## Selected Work
+<br>
 
-### [Yatharth](https://github.com/theusscoder)
-
-A trustworthy computer-vision pipeline focused on data and model integrity, provenance, and inference assurance across multi-contributor workflows.
-
-`Computer Vision` `ML` `Data Integrity`
-
-**Links:** [Repository](https://github.com/theusscoder) · Architecture notes *(add link when available)*
-
-### [GARUDA](https://github.com/theusscoder)
-
-A ground-to-air visual target acquisition and tracking system combining computer vision, embedded hardware, and UAV components.
-
-`Computer Vision` `Robotics` `Embedded Systems`
-
-**Links:** [Repository](https://github.com/theusscoder) · System design *(add link when available)*
-
-> Replace the project links above with the exact repository URLs for Yatharth and GARUDA before publishing.
-
-## Technical Inventory
-
-| Area | Technologies |
-|---|---|
-| **Languages** | Python · Java · C++ · JavaScript · SQL |
-| **Backend & Data** | FastAPI · Node.js · PostgreSQL · MySQL · Docker |
-| **ML & Computer Vision** | PyTorch · OpenCV · YOLO · DINOv2 · FAISS |
-| **Tools & Workflow** | Git · GitHub Actions · Linux · VS Code |
-
-*Keep only technologies you've used or are actively learning. This list is not meant to imply equal proficiency in every tool.*
-
-## Activity Log
-
-![GitHub contribution snake](https://raw.githubusercontent.com/theusscoder/theusscoder/output/github-contribution-grid-snake-dark.svg)
-
-<sub>The contribution animation is generated by GitHub Actions. If it doesn't appear immediately, run the workflow from the Actions tab.</sub>
-
-## Connect
-
-- GitHub: [@theusscoder](https://github.com/theusscoder)
-- LinkedIn: [Shridhar Udayagiri](https://www.linkedin.com/in/shridhar-udayagiri/)
-- Email: `theusscode@gmail.com` 
-
----
-
-
+[LinkedIn](https://www.linkedin.com/in/shridhar-udayagiri/) · [theusscode@gmail.com](mailto:theusscode@gmail.com)
